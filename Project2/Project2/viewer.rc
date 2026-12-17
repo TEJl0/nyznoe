@@ -1,0 +1,2 @@
+#define IDR_IMAGE 101
+IDR_IMAGE RCDATA "image.jpg"
